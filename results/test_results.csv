@@ -1,0 +1,5 @@
+Modelo,Accuracy,Precision,Recall,F1-Score,Parámetros,Tiempo (s)
+SimpleRNN,0.764,0.7995,0.7071,0.7505,652481,57.4469
+LSTM,0.8594,0.8758,0.8387,0.8568,677249,44.5669
+Transformer base,0.879,0.8942,0.8607,0.8771,690497,43.5532
+Transformer optimizado,0.8818,0.8821,0.8824,0.8823,690497,35.6377

@@ -1,0 +1,5 @@
+Modelo,F1 Validación,F1 Prueba,Diferencia (pp)
+SimpleRNN,0.7561,0.7505,-0.5681
+LSTM,0.8505,0.8568,0.6356
+Transformer base,0.8718,0.8771,0.5308
+Transformer optimizado,0.8784,0.8823,0.389
